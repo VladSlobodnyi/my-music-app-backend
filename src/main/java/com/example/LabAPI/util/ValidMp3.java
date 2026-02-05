@@ -1,15 +1,15 @@
-package com.example.LabAPI.validation;
+package com.example.LabAPI.util;
 
 import jakarta.validation.Constraint;
 import jakarta.validation.Payload;
 import java.lang.annotation.*;
 
-@Target({ElementType.FIELD})
+@Documented
+@Constraint(validatedBy = Mp3Validator.class)
+@Target({ ElementType.FIELD })
 @Retention(RetentionPolicy.RUNTIME)
-@Constraint(validatedBy = UsernameValidator.class)
-
-public @interface ValidUsername {
-    String message() default "Username cannot contain spaces";
+public @interface ValidMp3 {
+    String message() default "The URL must point to a file in .mp3 format.";
     Class<?>[] groups() default {};
     Class<? extends Payload>[] payload() default {};
 }

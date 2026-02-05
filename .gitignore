@@ -1,8 +1,13 @@
 HELP.md
 target/
+build/
+
 .mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
+
+*.log
+logs/
+
+.DS_Store
 
 ### STS ###
 .apt_generated
@@ -16,21 +21,12 @@ target/
 .env
 .db
 
-### IntelliJ IDEA ###
-.idea
+*.p12
+*.keystore
+
+.idea/
 *.iws
 *.iml
-*.ipr
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
 
-### VS Code ###
 .vscode/
